@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, sou o Pedro
 
-<!--
-**pedrodiniz474/pedrodiniz474** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software (UMC) e graduado em Direito.
+Trabalho com suporte de TI e estudo Python, Machine Learning e Java.
+Meu diferencial é juntar tecnologia e Direito, principalmente em
+privacidade de dados (LGPD).
 
-Here are some ideas to get you started:
+## Projetos
+- [student-stress-svm-gridsearch](https://github.com/pedrodiniz474/student-stress-svm-gridsearch): classificação de nível de estresse com SVM, Pipeline e GridSearchCV
+- [library-management-design-patterns](https://github.com/pedrodiniz474/library-management-design-patterns): sistema de biblioteca em Java EE refatorado com design patterns
+- [brasileirao-svm-gridsearch](https://github.com/pedrodiniz474/brasileirao-svm-gridsearch): previsão de vitória do mandante com SVM
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+Python · scikit-learn · pandas · Java · MySQL · Google Colab
+
+## Contato
+[LinkedIn](https://www.linkedin.com/in/pedrodiniz474) · pedrodiniz474@gmail.com
