@@ -11,7 +11,7 @@ privacidade de dados (LGPD).
 - [brasileirao-svm-gridsearch](https://github.com/pedrodiniz474/brasileirao-svm-gridsearch): previsão de vitória do mandante com SVM
 
 ## Tecnologias
-Python · scikit-learn · pandas · Java · MySQL · Google Colab
+Python · scikit-learn · pandas · Java · MySQL · Jupyter Notebook
 
 ## Contato
 [LinkedIn](https://www.linkedin.com/in/pedrodiniz474) · pedrodiniz474@gmail.com
