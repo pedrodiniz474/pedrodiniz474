@@ -33,7 +33,7 @@ Desenvolvo projetos envolvendo análise de dados, automação de processos e mod
 
 - Data Analytics e Engenharia de Dados
 - Machine Learning e Inteligência Artificial
-- - Cybersecurity e Segurança em Nuvem
+- Cybersecurity e Segurança em Nuvem
 - Privacidade e Governança de Dados (LGPD)
 
 ## Contato
